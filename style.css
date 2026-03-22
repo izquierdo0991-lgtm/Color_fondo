@@ -1,0 +1,83 @@
+/* PALETA DE COLORES */
+:root {
+    --color1: #2c3e50;
+    --color2: #e74c3c;
+    --color3: #27ae60;
+    --blanco: white;
+}
+
+/* RESET SIMPLE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* SECCIONES */
+.seccion {
+    height: 100vh;
+    text-align: center;
+    padding: 40px;
+    color: var(--blanco);
+}
+
+/* SECCIÓN 1 */
+.uno {
+    background: 
+        linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+        url("https://picsum.photos/800/600?1") center / cover no-repeat fixed;
+}
+
+/* SECCIÓN 2 */
+.dos {
+    background: 
+        linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+        url("https://picsum.photos/800/600?2") center / cover no-repeat fixed;
+}
+
+/* SECCIÓN 3 */
+.tres {
+    background: 
+        linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+        url("https://picsum.photos/800/600?3") center / cover no-repeat fixed;
+}
+
+/* TEXTO */
+h2 {
+    margin-bottom: 15px;
+}
+
+p {
+    margin-bottom: 20px;
+}
+
+/* BOTONES */
+.boton {
+    padding: 10px 20px;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+/* DEGRADADOS EN BOTONES */
+.uno .boton {
+    background: linear-gradient(to right, #3498db, #2980b9);
+}
+
+.dos .boton {
+    background: linear-gradient(to right, #ff6a6a, #e74c3c);
+}
+
+.tres .boton {
+    background: linear-gradient(to right, #2ecc71, #27ae60);
+}
+
+/* HOVER */
+.boton:hover {
+    opacity: 0.8;
+}
+
+.boton {
+    transition: 0.3s;
+}
